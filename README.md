@@ -56,6 +56,10 @@ use `LlamaIndex Nano Banana`. These show generic Ace account setup, not this too
 Set **`ACEDATACLOUD_API_TOKEN`** in the application environment, or pass `api_token`
 from a secret store. No key is included in the agent-visible tool schema.
 
+```bash
+export ACEDATACLOUD_API_TOKEN="YOUR_APPLICATION_API_KEY"
+```
+
 ```python
 from llama_index.tools.nano_banana_acedatacloud import NanoBananaToolSpec
 
